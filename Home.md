@@ -1,10 +1,15 @@
-Welcome to the official Dragon Mounts 3: DragonCraft wiki!
+Welcome to the official Dragon Mounts spellbound Skies wiki!
 # General
-Dragon Mounts 3: DragonCraft is the official third installment of Dragon Mounts and a remake of DragonCraft, with all the contents from Java Edition. It includes special features that adds quality of life improvements, cut content, and a different mechanics compared to it's prequel Dragon Mounts 2.
+Dragon Mounts Spellbound Skies: Spellbound Skies brings a magic focuesed dragon mounts expirience to your world, building on the game mechanics of dragon mounts 2.
 ### Dragons
-There are 5 dragons in DragonCraft.
-- Fire Dragon
-- Ice Dragon
-- Water Dragon
-- Emerald Dragon
-- Gold Dragon
+These dragons are planed to be in the full release:
+- Redstone Dragon (boss)
+- Quartz Dragon (boss)
+- Lapis Dragon (boss)
+- Emerald Dragon (boss)
+- Gold Dragon (boss)
+- Cherry Dragon (companion)
+
+Future plans:
+-skulk Draogn (companion)
+
