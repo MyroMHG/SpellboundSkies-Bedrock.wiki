@@ -11,5 +11,5 @@ These dragons are planed to be in the full release:
 - Cherry Dragon (companion)
 
 Future plans:
--skulk Draogn (companion)
+* Skulk Dragon (companion)
 
