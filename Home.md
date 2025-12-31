@@ -12,4 +12,5 @@ These dragons are planed to be in the full release:
 
 Future plans:
 * Sculk Dragon (companion)
+* implement conversion for companion dragon eggs
 
