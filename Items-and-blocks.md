@@ -10,7 +10,7 @@ Curently they are only decorative blocks but will play a role in the planed conv
 # Items
 ### Armor
 There are multipe armors in came. every armor compliments the dragon type that  it is conected to and the abilities of those dragons.
-### scales and ingots
+### Scales and ingots
 Scales and ingots are used to create armor and tools in the altars.
 ### Tools
 There are multiple tools that have special abilities depending on the type (every type has another tool that it is connected to).
