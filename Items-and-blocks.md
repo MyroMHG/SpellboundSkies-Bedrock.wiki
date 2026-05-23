@@ -5,7 +5,7 @@ There are 2 altars in game that function as crafting stations for dragon related
 <img width="401" height="402" alt="altar" src="https://github.com/user-attachments/assets/9e548ecf-603b-4415-9401-53d5e1036616" />
 
 ### Nest blocks
-Curently they are only decorative blocks but will play a role in the planed conversions of dragon eggs.
+Needed for the conversion of eggs.
 
 # Items
 ### Armor
